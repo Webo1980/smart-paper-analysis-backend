@@ -1,0 +1,3910 @@
+[
+    {
+        "id": "R11",
+        "name": "Science",
+        "category": true,
+        "subfields": [
+            {
+                "id": "R107",
+                "name": "Physical Sciences & Mathematics",
+                "category": false,
+                "subfields": [
+                    {
+                        "id": "R108",
+                        "name": "Applied Mathematics",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R109",
+                                "name": "Control Theory",
+                                "category": false
+                            },
+                            {
+                                "id": "R110",
+                                "name": "Dynamic Systems",
+                                "category": false
+                            },
+                            {
+                                "id": "R111",
+                                "name": "Non-linear Dynamics",
+                                "category": false
+                            },
+                            {
+                                "id": "R112",
+                                "name": "Numerical Analysis and Computation",
+                                "category": false
+                            },
+                            {
+                                "id": "R113",
+                                "name": "Partial Differential Equations",
+                                "category": false
+                            },
+                            {
+                                "id": "R114",
+                                "name": "Ordinary Differential Equations and Applied Dynamics",
+                                "category": false
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R115",
+                        "name": "Astrophysics and Astronomy",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R116",
+                                "name": "Physical Processes",
+                                "category": false
+                            },
+                            {
+                                "id": "R117",
+                                "name": "Instrumentation",
+                                "category": false
+                            },
+                            {
+                                "id": "R118",
+                                "name": "The Sun and the Solar System",
+                                "category": false
+                            },
+                            {
+                                "id": "R119",
+                                "name": "Stars, Interstellar Medium and the Galaxy",
+                                "category": false
+                            },
+                            {
+                                "id": "R120",
+                                "name": "External Galaxies",
+                                "category": false
+                            },
+                            {
+                                "id": "R121",
+                                "name": "Cosmology",
+                                "category": false
+                            },
+                            {
+                                "id": "R138056",
+                                "name": "Planetary Sciences",
+                                "category": false
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R122",
+                        "name": "Chemistry",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R123",
+                                "name": "Analytical Chemistry",
+                                "category": false
+                            },
+                            {
+                                "id": "R124",
+                                "name": "Biochemistry",
+                                "category": false
+                            },
+                            {
+                                "id": "R125",
+                                "name": "Environmental Chemistry",
+                                "category": false
+                            },
+                            {
+                                "id": "R126",
+                                "name": "Materials Chemistry",
+                                "category": false
+                            },
+                            {
+                                "id": "R127",
+                                "name": "Medicinal-Pharmaceutical Chemistry",
+                                "category": false
+                            },
+                            {
+                                "id": "R128",
+                                "name": "Inorganic Chemistry",
+                                "category": false
+                            },
+                            {
+                                "id": "R129",
+                                "name": "Organic Chemistry",
+                                "category": false
+                            },
+                            {
+                                "id": "R130",
+                                "name": "Physical Chemistry",
+                                "category": false,
+                                "subfields": [
+                                    {
+                                        "id": "R137714",
+                                        "name": "Physical Chemistry of Molecules, Liquids and Interfaces, Biophysical Chemistry",
+                                        "category": false
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "R131",
+                                "name": "Polymer Chemistry",
+                                "category": false
+                            },
+                            {
+                                "id": "R137540",
+                                "name": "Theoretical Chemistry",
+                                "category": false,
+                                "subfields": [
+                                    {
+                                        "id": "R137544",
+                                        "name": "Theoretical Chemistry: Electron Structure, Dynamics, Simulation",
+                                        "category": false
+                                    },
+                                    {
+                                        "id": "R137545",
+                                        "name": "Theoretical Chemistry: Molecules, Materials, Surfaces",
+                                        "category": false
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "R137541",
+                                "name": "Solid State and Surface Chemistry, Material Synthesis",
+                                "category": false
+                            },
+                            {
+                                "id": "R137651",
+                                "name": "Process Engineering, Technical Chemistry",
+                                "category": false,
+                                "subfields": [
+                                    {
+                                        "id": "R137652",
+                                        "name": "Technical Chemistry",
+                                        "category": false
+                                    },
+                                    {
+                                        "id": "R137653",
+                                        "name": "Chemical and Thermal Process Engineering",
+                                        "category": false
+                                    },
+                                    {
+                                        "id": "R137654",
+                                        "name": "Mechanical Process Engineering",
+                                        "category": false
+                                    },
+                                    {
+                                        "id": "R137655",
+                                        "name": "Biological Process Engineering",
+                                        "category": false
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "R137711",
+                                "name": "Molecular Chemistry",
+                                "category": false,
+                                "subfields": [
+                                    {
+                                        "id": "R137712",
+                                        "name": "Inorganic Molecular Chemistry - Synthesis and Characterisation",
+                                        "category": false
+                                    },
+                                    {
+                                        "id": "R137713",
+                                        "name": "Organic Molecular Chemistry - Synthesis and Characterisation",
+                                        "category": false
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "R137715",
+                                "name": "Biological Chemistry and Food Chemistry",
+                                "category": false,
+                                "subfields": [
+                                    {
+                                        "id": "R137716",
+                                        "name": "Biological and Biomimetic Chemistry",
+                                        "category": false
+                                    },
+                                    {
+                                        "id": "R85",
+                                        "name": "Food Chemistry",
+                                        "category": false
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R132",
+                        "name": "Computer Sciences",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R112117",
+                                "name": "Cryptography and Security",
+                                "category": false
+                            },
+                            {
+                                "id": "R112118",
+                                "name": "Computer Vision and Pattern Recognition",
+                                "category": false
+                            },
+                            {
+                                "id": "R112119",
+                                "name": "Computers and Society",
+                                "category": false
+                            },
+                            {
+                                "id": "R112121",
+                                "name": "Computer Science General Literature",
+                                "category": false
+                            },
+                            {
+                                "id": "R112122",
+                                "name": "Computer Science and Game Theory",
+                                "category": false
+                            },
+                            {
+                                "id": "R112123",
+                                "name": "Human Computer Interfaces",
+                                "category": false
+                            },
+                            {
+                                "id": "R133",
+                                "name": "Artificial Intelligence",
+                                "category": false,
+                                "subfields": [
+                                    {
+                                        "id": "R112125",
+                                        "name": "Machine Learning",
+                                        "category": false
+                                    },
+                                    {
+                                        "id": "R112127",
+                                        "name": "Multiagent Systems",
+                                        "category": false
+                                    },
+                                    {
+                                        "id": "R112129",
+                                        "name": "Neural and Evolutionary Computing",
+                                        "category": false
+                                    },
+                                    {
+                                        "id": "R112132",
+                                        "name": "Audio and Speech Processing",
+                                        "category": false
+                                    },
+                                    {
+                                        "id": "R112133",
+                                        "name": "Image and Video Processing",
+                                        "category": false
+                                    },
+                                    {
+                                        "id": "R145261",
+                                        "name": "Natural Language Processing",
+                                        "category": false
+                                    },
+                                    {
+                                        "id": "R78413",
+                                        "name": "Learner-Interface Interaction",
+                                        "category": false
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "R134",
+                                "name": "Computer and Systems Architecture",
+                                "category": false
+                            },
+                            {
+                                "id": "R135",
+                                "name": "Databases/Information Systems",
+                                "category": false,
+                                "subfields": [
+                                    {
+                                        "id": "R112120",
+                                        "name": "Digital Libraries",
+                                        "category": false
+                                    },
+                                    {
+                                        "id": "R141823",
+                                        "name": "Semantic Web",
+                                        "category": false
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "R136",
+                                "name": "Graphics",
+                                "category": false
+                            },
+                            {
+                                "id": "R137",
+                                "name": "Numerical Analysis/Scientific Computing",
+                                "category": false
+                            },
+                            {
+                                "id": "R137676",
+                                "name": "Theoretical Computer Science",
+                                "category": false
+                            },
+                            {
+                                "id": "R137677",
+                                "name": "Software Engineering and Programming Languages",
+                                "category": false
+                            },
+                            {
+                                "id": "R137678",
+                                "name": "Security and Dependability",
+                                "category": false
+                            },
+                            {
+                                "id": "R137679",
+                                "name": "Operating, Communication, Database and Distributed Systems",
+                                "category": false
+                            },
+                            {
+                                "id": "R137680",
+                                "name": "Interactive and Intelligent Systems, Image and Language Processing, Computer Graphics and Visualisation",
+                                "category": false
+                            },
+                            {
+                                "id": "R137681",
+                                "name": "Information Systems, Process and Knowledge Management",
+                                "category": false
+                            },
+                            {
+                                "id": "R137682",
+                                "name": "Computer Architecture and Embedded Systems",
+                                "category": false
+                            },
+                            {
+                                "id": "R137683",
+                                "name": "Massively Parallel and Data-Intensive Systems",
+                                "category": false
+                            },
+                            {
+                                "id": "R138",
+                                "name": "Programming Languages/Compilers",
+                                "category": false
+                            },
+                            {
+                                "id": "R139",
+                                "name": "OS/Networks",
+                                "category": false,
+                                "subfields": [
+                                    {
+                                        "id": "R112130",
+                                        "name": "Networking and Internet Architecture",
+                                        "category": false
+                                    },
+                                    {
+                                        "id": "R112131",
+                                        "name": "Operating Systems",
+                                        "category": false
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "R140",
+                                "name": "Software Engineering",
+                                "category": false,
+                                "subfields": [
+                                    {
+                                        "id": "R215741",
+                                        "name": "Requirements Engineering",
+                                        "category": false
+                                    },
+                                    {
+                                        "id": "R659055",
+                                        "name": "Software Architecture and Design",
+                                        "category": false
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "R141",
+                                "name": "Theory/Algorithms",
+                                "category": false,
+                                "subfields": [
+                                    {
+                                        "id": "R112096",
+                                        "name": "Computational Complexity",
+                                        "category": false
+                                    },
+                                    {
+                                        "id": "R112097",
+                                        "name": "Computational Geometry",
+                                        "category": false
+                                    },
+                                    {
+                                        "id": "R112124",
+                                        "name": "Information Theory",
+                                        "category": false
+                                    },
+                                    {
+                                        "id": "R112126",
+                                        "name": "Logic in Computer Science",
+                                        "category": false
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R137635",
+                        "name": "Optics, Quantum Optics and Physics of Atoms, Molecules and Plasmas",
+                        "category": false
+                    },
+                    {
+                        "id": "R137637",
+                        "name": "Particles, Nuclei and Fields",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R137638",
+                                "name": "Nuclear and Elementary Particle Physics, Quantum Mechanics, Relativity, Fields",
+                                "category": false
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R137639",
+                        "name": "Statistical Physics, Soft Matter, Biological Physics, Nonlinear Dynamics",
+                        "category": false
+                    },
+                    {
+                        "id": "R137641",
+                        "name": "Water Research",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R137642",
+                                "name": "Hydrogeology, Hydrology, Limnology, Urban Water Management, Water Chemistry, Integrated Water Resources Management",
+                                "category": false
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R137643",
+                        "name": "Chemical Solid State and Surface Research",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R137541",
+                                "name": "Solid State and Surface Chemistry, Material Synthesis",
+                                "category": false
+                            },
+                            {
+                                "id": "R137717",
+                                "name": "Physical Chemistry of Solids and Surfaces, Material Characterisation",
+                                "category": false
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R137644",
+                        "name": "Polymer Research",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R137542",
+                                "name": "Preparatory and Physical Chemistry of Polymers",
+                                "category": false
+                            },
+                            {
+                                "id": "R137543",
+                                "name": "Experimental and Theoretical Physics of Polymers",
+                                "category": false
+                            },
+                            {
+                                "id": "R137645",
+                                "name": "Polymer Materials",
+                                "category": false
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R137718",
+                        "name": "Mineralogy, Petrology and Geochemistry",
+                        "category": false
+                    },
+                    {
+                        "id": "R142",
+                        "name": "Earth Sciences",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R143",
+                                "name": "Biogeochemistry",
+                                "category": false
+                            },
+                            {
+                                "id": "R144",
+                                "name": "Cosmochemistry",
+                                "category": false
+                            },
+                            {
+                                "id": "R145",
+                                "name": "Environmental Sciences",
+                                "category": false
+                            },
+                            {
+                                "id": "R146",
+                                "name": "Geology",
+                                "category": false
+                            },
+                            {
+                                "id": "R147",
+                                "name": "Geochemistry",
+                                "category": false
+                            },
+                            {
+                                "id": "R148",
+                                "name": "Geophysics and Seismology",
+                                "category": false,
+                                "subfields": [
+                                    {
+                                        "id": "R114016",
+                                        "name": "Geophysics",
+                                        "category": false
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "R149",
+                                "name": "Glaciology",
+                                "category": false
+                            },
+                            {
+                                "id": "R150",
+                                "name": "Mineral Physics",
+                                "category": false
+                            },
+                            {
+                                "id": "R151",
+                                "name": "Paleobiology",
+                                "category": false
+                            },
+                            {
+                                "id": "R152",
+                                "name": "Paleontology",
+                                "category": false
+                            },
+                            {
+                                "id": "R153",
+                                "name": "Soil Science",
+                                "category": false
+                            },
+                            {
+                                "id": "R154",
+                                "name": "Tectonics and Structure",
+                                "category": false
+                            },
+                            {
+                                "id": "R155",
+                                "name": "Vulcanology",
+                                "category": false
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R156",
+                        "name": "Mathematics",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R112128",
+                                "name": "Mathematical Software",
+                                "category": false
+                            },
+                            {
+                                "id": "R112136",
+                                "name": "Category Theory",
+                                "category": false
+                            },
+                            {
+                                "id": "R112137",
+                                "name": "Complex Variables",
+                                "category": false
+                            },
+                            {
+                                "id": "R112140",
+                                "name": "Mathematics History and Overview",
+                                "category": false
+                            },
+                            {
+                                "id": "R157",
+                                "name": "Algebra",
+                                "category": false,
+                                "subfields": [
+                                    {
+                                        "id": "R112134",
+                                        "name": "Commutative Algebra",
+                                        "category": false
+                                    },
+                                    {
+                                        "id": "R112142",
+                                        "name": "Quantum Algebra",
+                                        "category": false
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "R158",
+                                "name": "Algebraic Geometry",
+                                "category": false
+                            },
+                            {
+                                "id": "R159",
+                                "name": "Analysis",
+                                "category": false
+                            },
+                            {
+                                "id": "R160",
+                                "name": "Discrete Mathematics and Combinatorics",
+                                "category": false
+                            },
+                            {
+                                "id": "R161",
+                                "name": "Dynamics/Dynamical Systems",
+                                "category": false
+                            },
+                            {
+                                "id": "R162",
+                                "name": "Geometry and Topology",
+                                "category": false,
+                                "subfields": [
+                                    {
+                                        "id": "R112135",
+                                        "name": "Algebraic Topology",
+                                        "category": false
+                                    },
+                                    {
+                                        "id": "R112138",
+                                        "name": "Differential Geometry",
+                                        "category": false
+                                    },
+                                    {
+                                        "id": "R112139",
+                                        "name": "General Topology",
+                                        "category": false
+                                    },
+                                    {
+                                        "id": "R112141",
+                                        "name": "Metric Geometry",
+                                        "category": false
+                                    },
+                                    {
+                                        "id": "R112143",
+                                        "name": "Symplectic Geometry",
+                                        "category": false
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "R163",
+                                "name": "Harmonic Analysis and Representation",
+                                "category": false
+                            },
+                            {
+                                "id": "R164",
+                                "name": "Logic and Foundations",
+                                "category": false
+                            },
+                            {
+                                "id": "R165",
+                                "name": "Number Theory",
+                                "category": false
+                            },
+                            {
+                                "id": "R166",
+                                "name": "Set Theory",
+                                "category": false
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R167",
+                        "name": "Oceanography and Atmospheric Sciences and Meteorology",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R168",
+                                "name": "Atmospheric Sciences",
+                                "category": false
+                            },
+                            {
+                                "id": "R169",
+                                "name": "Climate",
+                                "category": false
+                            },
+                            {
+                                "id": "R170",
+                                "name": "Fresh Water Studies",
+                                "category": false
+                            },
+                            {
+                                "id": "R171",
+                                "name": "Meteorology",
+                                "category": false
+                            },
+                            {
+                                "id": "R172",
+                                "name": "Oceanography",
+                                "category": false
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R173",
+                        "name": "Physics",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R113277",
+                                "name": "Nonlinear Sciences",
+                                "category": false,
+                                "subfields": [
+                                    {
+                                        "id": "R114000",
+                                        "name": "Adaptation and Self-Organizing Systems",
+                                        "category": false
+                                    },
+                                    {
+                                        "id": "R114001",
+                                        "name": "Chaotic Dynamics",
+                                        "category": false
+                                    },
+                                    {
+                                        "id": "R114002",
+                                        "name": "Cellular Automata and Lattice Gases",
+                                        "category": false
+                                    },
+                                    {
+                                        "id": "R114003",
+                                        "name": "Pattern Formation and Solitons",
+                                        "category": false
+                                    },
+                                    {
+                                        "id": "R114004",
+                                        "name": "Exactly Solvable and Integrable Systems",
+                                        "category": false
+                                    },
+                                    {
+                                        "id": "R114005",
+                                        "name": "Nuclear Experiment",
+                                        "category": false
+                                    },
+                                    {
+                                        "id": "R114006",
+                                        "name": "Nuclear Theory",
+                                        "category": false
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "R114005",
+                                "name": "Nuclear Experiment",
+                                "category": false
+                            },
+                            {
+                                "id": "R114007",
+                                "name": "Accelerator Physics",
+                                "category": false
+                            },
+                            {
+                                "id": "R114008",
+                                "name": "Applied Physics",
+                                "category": false
+                            },
+                            {
+                                "id": "R114011",
+                                "name": "Classical Physics",
+                                "category": false
+                            },
+                            {
+                                "id": "R114012",
+                                "name": "Computational Physics",
+                                "category": false
+                            },
+                            {
+                                "id": "R114013",
+                                "name": "Data Analysis, Statistics and Probability",
+                                "category": false
+                            },
+                            {
+                                "id": "R114014",
+                                "name": "Physics Education",
+                                "category": false
+                            },
+                            {
+                                "id": "R114015",
+                                "name": "General Physics",
+                                "category": false
+                            },
+                            {
+                                "id": "R114137",
+                                "name": "History and Philosophy of Physics",
+                                "category": false
+                            },
+                            {
+                                "id": "R114138",
+                                "name": "Medical Physics",
+                                "category": false
+                            },
+                            {
+                                "id": "R114139",
+                                "name": "Popular Physics",
+                                "category": false
+                            },
+                            {
+                                "id": "R114141",
+                                "name": "Space Physics",
+                                "category": false
+                            },
+                            {
+                                "id": "R137539",
+                                "name": "Geophysics and Geodesy",
+                                "category": false,
+                                "subfields": [
+                                    {
+                                        "id": "R114016",
+                                        "name": "Geophysics",
+                                        "category": false
+                                    },
+                                    {
+                                        "id": "R137640",
+                                        "name": "Geodesy, Photogrammetry, Remote Sensing, Geoinformatics, Cartography",
+                                        "category": false
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "R175",
+                                "name": "Atomic, Molecular and Optical Physics",
+                                "category": false,
+                                "subfields": [
+                                    {
+                                        "id": "R114009",
+                                        "name": "Atomic and Molecular Clusters",
+                                        "category": false
+                                    },
+                                    {
+                                        "id": "R114010",
+                                        "name": "Atomic Physics",
+                                        "category": false
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "R176",
+                                "name": "Biological and Chemical Physics",
+                                "category": false
+                            },
+                            {
+                                "id": "R177",
+                                "name": "Condensed Matter Physics",
+                                "category": false,
+                                "subfields": [
+                                    {
+                                        "id": "R112144",
+                                        "name": "Disordered Systems and Neural Networks",
+                                        "category": false
+                                    },
+                                    {
+                                        "id": "R112145",
+                                        "name": "Mesoscale and Nanoscale Physics",
+                                        "category": false
+                                    },
+                                    {
+                                        "id": "R112147",
+                                        "name": "Soft Condensed Matter",
+                                        "category": false
+                                    },
+                                    {
+                                        "id": "R137551",
+                                        "name": "Experimental Condensed Matter Physics",
+                                        "category": false
+                                    },
+                                    {
+                                        "id": "R137552",
+                                        "name": "Theoretical Condensed Matter Physics",
+                                        "category": false
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "R178",
+                                "name": "Cosmology, Relativity, and Gravity",
+                                "category": false
+                            },
+                            {
+                                "id": "R179",
+                                "name": "Elementary Particles and Fields and String Theory",
+                                "category": false
+                            },
+                            {
+                                "id": "R180",
+                                "name": "Engineering Physics",
+                                "category": false
+                            },
+                            {
+                                "id": "R181",
+                                "name": "Fluid Dynamics",
+                                "category": false
+                            },
+                            {
+                                "id": "R182",
+                                "name": "Non-linear Dynamics",
+                                "category": false
+                            },
+                            {
+                                "id": "R183",
+                                "name": "Nuclear",
+                                "category": false
+                            },
+                            {
+                                "id": "R184",
+                                "name": "Optics",
+                                "category": false
+                            },
+                            {
+                                "id": "R185",
+                                "name": "Plasma and Beam Physics",
+                                "category": false
+                            },
+                            {
+                                "id": "R186",
+                                "name": "Quantum Physics",
+                                "category": false,
+                                "subfields": [
+                                    {
+                                        "id": "R112146",
+                                        "name": "Quantum Gases",
+                                        "category": false
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R187",
+                        "name": "Statistics and Probability",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R114013",
+                                "name": "Data Analysis, Statistics and Probability",
+                                "category": false
+                            },
+                            {
+                                "id": "R114151",
+                                "name": "Other Statistics",
+                                "category": false
+                            },
+                            {
+                                "id": "R188",
+                                "name": "Applied Statistics",
+                                "category": false
+                            },
+                            {
+                                "id": "R189",
+                                "name": "Biostatistics",
+                                "category": false
+                            },
+                            {
+                                "id": "R190",
+                                "name": "Biometry",
+                                "category": false
+                            },
+                            {
+                                "id": "R191",
+                                "name": "Probability",
+                                "category": false
+                            },
+                            {
+                                "id": "R192",
+                                "name": "Statistical Methodology",
+                                "category": false
+                            },
+                            {
+                                "id": "R193",
+                                "name": "Statistical Theory",
+                                "category": false
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "id": "R12",
+                "name": "Life Sciences",
+                "category": false,
+                "subfields": [
+                    {
+                        "id": "R104",
+                        "name": "Bioinformatics",
+                        "category": false
+                    },
+                    {
+                        "id": "R105",
+                        "name": "Biotechnology",
+                        "category": false
+                    },
+                    {
+                        "id": "R106",
+                        "name": "Systems Biology",
+                        "category": false
+                    },
+                    {
+                        "id": "R13",
+                        "name": "Biochemistry, Biophysics, and Structural Biology",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R14",
+                                "name": "Biochemistry",
+                                "category": false
+                            },
+                            {
+                                "id": "R15",
+                                "name": "Biogeochemistry",
+                                "category": false
+                            },
+                            {
+                                "id": "R16",
+                                "name": "Biophysics",
+                                "category": false
+                            },
+                            {
+                                "id": "R17",
+                                "name": "Molecular Biology",
+                                "category": false,
+                                "subfields": [
+                                    {
+                                        "id": "R114144",
+                                        "name": "Biomolecules",
+                                        "category": false
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "R18",
+                                "name": "Structural Biology",
+                                "category": false
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R136133",
+                        "name": "Medicine",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R136134",
+                                "name": "Epidemiology and Medical Biometry/Statistics",
+                                "category": false
+                            },
+                            {
+                                "id": "R136135",
+                                "name": "Public Health, Health Services Research, Social Medicine",
+                                "category": false
+                            },
+                            {
+                                "id": "R136136",
+                                "name": "Human Genetics",
+                                "category": false
+                            },
+                            {
+                                "id": "R136137",
+                                "name": "Nutritional Sciences",
+                                "category": false
+                            },
+                            {
+                                "id": "R136138",
+                                "name": "Medical Informatics and Medical Bioinformatics",
+                                "category": false
+                            },
+                            {
+                                "id": "R136139",
+                                "name": "Radiology, Nuclear Medicine, Radiotherapy, Radiobiology",
+                                "category": false
+                            },
+                            {
+                                "id": "R136140",
+                                "name": "Medical Physics, Biomedical Technology",
+                                "category": false
+                            },
+                            {
+                                "id": "R136143",
+                                "name": "Pharmacy",
+                                "category": false
+                            },
+                            {
+                                "id": "R136144",
+                                "name": "Anaesthesiology",
+                                "category": false
+                            },
+                            {
+                                "id": "R136145",
+                                "name": "Cardiology, Angiology",
+                                "category": false
+                            },
+                            {
+                                "id": "R136146",
+                                "name": "Pneumology, Thoracic Surgery",
+                                "category": false
+                            },
+                            {
+                                "id": "R136147",
+                                "name": "Hematology, Oncology",
+                                "category": false
+                            },
+                            {
+                                "id": "R136148",
+                                "name": "Gastroenterology",
+                                "category": false
+                            },
+                            {
+                                "id": "R136149",
+                                "name": "Nephrology",
+                                "category": false
+                            },
+                            {
+                                "id": "R136150",
+                                "name": "Rheumatology",
+                                "category": false
+                            },
+                            {
+                                "id": "R136151",
+                                "name": "Dermatology",
+                                "category": false
+                            },
+                            {
+                                "id": "R136152",
+                                "name": "Pediatric and Adolescent Medicine",
+                                "category": false
+                            },
+                            {
+                                "id": "R136153",
+                                "name": "Gynaecology and Obstetrics",
+                                "category": false
+                            },
+                            {
+                                "id": "R136154",
+                                "name": "Clinical Immunology and Allergology",
+                                "category": false
+                            },
+                            {
+                                "id": "R136155",
+                                "name": "Reproductive Medicine, Urology",
+                                "category": false
+                            },
+                            {
+                                "id": "R136156",
+                                "name": "Biogerontology and Geriatric Medicine",
+                                "category": false
+                            },
+                            {
+                                "id": "R136157",
+                                "name": "General and Visceral Surgery",
+                                "category": false
+                            },
+                            {
+                                "id": "R136158",
+                                "name": "Cardiac and Vascular Sugery",
+                                "category": false
+                            },
+                            {
+                                "id": "R136159",
+                                "name": "Orthopaedics, Traumatology, Reconstructive Surgery",
+                                "category": false
+                            },
+                            {
+                                "id": "R136160",
+                                "name": "Dentistry, Oral Surgery",
+                                "category": false
+                            },
+                            {
+                                "id": "R136161",
+                                "name": "Otolaryngology",
+                                "category": false
+                            },
+                            {
+                                "id": "R136162",
+                                "name": "Clinical Infectiology and Tropical Medicine",
+                                "category": false
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R136172",
+                        "name": "Agriculture, Forestry and Veterinary Medicine",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R136173",
+                                "name": "Ecology of Land Use",
+                                "category": false
+                            },
+                            {
+                                "id": "R136174",
+                                "name": "Veterinary Medical Sciene",
+                                "category": false
+                            },
+                            {
+                                "id": "R136175",
+                                "name": "Animal Breeding, Animal Nutrition, Animal Husbandry",
+                                "category": false
+                            },
+                            {
+                                "id": "R136177",
+                                "name": "Plant Cultivation, Plant Nutrition, Agricultural Technology",
+                                "category": false
+                            },
+                            {
+                                "id": "R136178",
+                                "name": "Agricultural Economics, Agricultural Policy, Agricultural Sociology",
+                                "category": false
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R19",
+                        "name": "Cell and Developmental Biology",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R20",
+                                "name": "Anatomy",
+                                "category": false
+                            },
+                            {
+                                "id": "R21",
+                                "name": "Cell Biology",
+                                "category": false,
+                                "subfields": [
+                                    {
+                                        "id": "R114145",
+                                        "name": "Cell Behavior",
+                                        "category": false
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "R22",
+                                "name": "Developmental Biology",
+                                "category": false
+                            },
+                            {
+                                "id": "R23",
+                                "name": "Cancer Biology",
+                                "category": false
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R24",
+                        "name": "Ecology and Evolutionary Biology",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R25",
+                                "name": "Behavior and Ethology",
+                                "category": false
+                            },
+                            {
+                                "id": "R26",
+                                "name": "Biogeochemistry",
+                                "category": false
+                            },
+                            {
+                                "id": "R27",
+                                "name": "Botany",
+                                "category": false
+                            },
+                            {
+                                "id": "R28",
+                                "name": "Evolution",
+                                "category": false
+                            },
+                            {
+                                "id": "R29",
+                                "name": "Population Biology",
+                                "category": false
+                            },
+                            {
+                                "id": "R30",
+                                "name": "Terrestrial and Aquatic Ecology",
+                                "category": false
+                            },
+                            {
+                                "id": "R593766",
+                                "name": "Invasion biology",
+                                "category": false
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R31",
+                        "name": "Public Health",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R32",
+                                "name": "Environmental Health",
+                                "category": false
+                            },
+                            {
+                                "id": "R33",
+                                "name": "Epidemiology",
+                                "category": false
+                            },
+                            {
+                                "id": "R34",
+                                "name": "Biostatistics",
+                                "category": false
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R35",
+                        "name": "Genetics and Genomics",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R36",
+                                "name": "Computational Biology",
+                                "category": false
+                            },
+                            {
+                                "id": "R37",
+                                "name": "Genetics",
+                                "category": false
+                            },
+                            {
+                                "id": "R38",
+                                "name": "Genomics",
+                                "category": false
+                            },
+                            {
+                                "id": "R39",
+                                "name": "Molecular genetics",
+                                "category": false
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R40",
+                        "name": "Immunology and Infectious Disease",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R41",
+                                "name": "Immunity",
+                                "category": false
+                            },
+                            {
+                                "id": "R42",
+                                "name": "Immunology of Infectious Disease",
+                                "category": false
+                            },
+                            {
+                                "id": "R43",
+                                "name": "Immunopathology",
+                                "category": false
+                            },
+                            {
+                                "id": "R44",
+                                "name": "Immunoprophylaxis and Therapy",
+                                "category": false
+                            },
+                            {
+                                "id": "R45",
+                                "name": "Pathology",
+                                "category": false
+                            },
+                            {
+                                "id": "R46",
+                                "name": "Parasitology",
+                                "category": false
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R47",
+                        "name": "Biology/Integrated Biology/ Integrated Biomedical Sciences",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R114146",
+                                "name": "Other Quantitative Biology",
+                                "category": false
+                            },
+                            {
+                                "id": "R114147",
+                                "name": "Quantitative Methods)",
+                                "category": false
+                            },
+                            {
+                                "id": "R48",
+                                "name": "Biomechanics",
+                                "category": false
+                            },
+                            {
+                                "id": "R49",
+                                "name": "Exercise Physiology",
+                                "category": false
+                            },
+                            {
+                                "id": "R50",
+                                "name": "Motor Control",
+                                "category": false
+                            },
+                            {
+                                "id": "R51",
+                                "name": "Psychology of Movement",
+                                "category": false
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R52",
+                        "name": "Microbiology",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R136129",
+                                "name": "Metabolism, Biochemistry and Genetics of Microorganisms",
+                                "category": false
+                            },
+                            {
+                                "id": "R136130",
+                                "name": "Microbial Ecology and Applied Microbiology",
+                                "category": false
+                            },
+                            {
+                                "id": "R136131",
+                                "name": "Medical Microbiology and Mycology, Hygiene, Molecular Infection Biology",
+                                "category": false
+                            },
+                            {
+                                "id": "R53",
+                                "name": "Bacteriology",
+                                "category": false
+                            },
+                            {
+                                "id": "R54",
+                                "name": "Environmental Microbiology and Microbial Ecology",
+                                "category": false
+                            },
+                            {
+                                "id": "R55",
+                                "name": "Microbial Physiology",
+                                "category": false
+                            },
+                            {
+                                "id": "R56",
+                                "name": "Pathogenic Microbiology",
+                                "category": false
+                            },
+                            {
+                                "id": "R57",
+                                "name": "Virology",
+                                "category": false
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R58",
+                        "name": "Neuroscience and Neurobiology",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R136163",
+                                "name": "Developmental Neurobiology",
+                                "category": false
+                            },
+                            {
+                                "id": "R136164",
+                                "name": "Experimental and Theoretical Network Neuroscience",
+                                "category": false
+                            },
+                            {
+                                "id": "R136166",
+                                "name": "Experimental Models for the Understanding of Nervous System Diseases",
+                                "category": false
+                            },
+                            {
+                                "id": "R136167",
+                                "name": "Clinical Neurology; Neurosurgery and Neuroradiology",
+                                "category": false
+                            },
+                            {
+                                "id": "R136168",
+                                "name": "Biological Psychiatry",
+                                "category": false
+                            },
+                            {
+                                "id": "R136169",
+                                "name": "Clinical Psychiatry, Psychotherapy, Child and Adolescent Psychiatry",
+                                "category": false
+                            },
+                            {
+                                "id": "R136170",
+                                "name": "Ophthalmology",
+                                "category": false
+                            },
+                            {
+                                "id": "R136171",
+                                "name": "Molecular and Cellular Neurology and Neuropathology",
+                                "category": false
+                            },
+                            {
+                                "id": "R59",
+                                "name": "Behavioral Neurobiology",
+                                "category": false
+                            },
+                            {
+                                "id": "R60",
+                                "name": "Cognitive Neuroscience",
+                                "category": false,
+                                "subfields": [
+                                    {
+                                        "id": "R111778",
+                                        "name": "Communication Neuroscience",
+                                        "category": false
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "R61",
+                                "name": "Computational Neuroscience",
+                                "category": false
+                            },
+                            {
+                                "id": "R62",
+                                "name": "Developmental Neuroscience",
+                                "category": false
+                            },
+                            {
+                                "id": "R63",
+                                "name": "Molecular and Cellular Neuroscience",
+                                "category": false
+                            },
+                            {
+                                "id": "R64",
+                                "name": "Systems Neuroscience",
+                                "category": false
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R65",
+                        "name": "Nursing Pharmacology, Toxicology and Environmental Health",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R66",
+                                "name": "Environmental Health",
+                                "category": false
+                            },
+                            {
+                                "id": "R67",
+                                "name": "Medicinal Chemistry and Pharmaceutics",
+                                "category": false
+                            },
+                            {
+                                "id": "R68",
+                                "name": "Pharmacology",
+                                "category": false
+                            },
+                            {
+                                "id": "R69",
+                                "name": "Toxicology",
+                                "category": false
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R70",
+                        "name": "Physiology",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R71",
+                                "name": "Cellular and Molecular Physiology",
+                                "category": false
+                            },
+                            {
+                                "id": "R72",
+                                "name": "Comparative and Evolutionary Physiology",
+                                "category": false
+                            },
+                            {
+                                "id": "R73",
+                                "name": "Endocrinology",
+                                "category": false
+                            },
+                            {
+                                "id": "R74",
+                                "name": "Exercise Physiology",
+                                "category": false
+                            },
+                            {
+                                "id": "R75",
+                                "name": "Systems and Integrative Physiology",
+                                "category": false
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R76",
+                        "name": "Animal Sciences",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R77",
+                                "name": "Animal Sciences",
+                                "category": false
+                            },
+                            {
+                                "id": "R78",
+                                "name": "Aquaculture and Fisheries",
+                                "category": false
+                            },
+                            {
+                                "id": "R79",
+                                "name": "Dairy Science",
+                                "category": false
+                            },
+                            {
+                                "id": "R80",
+                                "name": "Poultry (or Avian) Science",
+                                "category": false
+                            },
+                            {
+                                "id": "R81",
+                                "name": "Zoology",
+                                "category": false,
+                                "subfields": [
+                                    {
+                                        "id": "R136124",
+                                        "name": "Systematics and Morphology (Zoology)",
+                                        "category": false
+                                    },
+                                    {
+                                        "id": "R136125",
+                                        "name": "Evolution, Anthropology",
+                                        "category": false
+                                    },
+                                    {
+                                        "id": "R136126",
+                                        "name": "Animal Physiology and Biochemistry",
+                                        "category": false
+                                    },
+                                    {
+                                        "id": "R136127",
+                                        "name": "Ecology and Biodiversity of Animals and Ecosystems, Organismic Interactions",
+                                        "category": false
+                                    },
+                                    {
+                                        "id": "R136128",
+                                        "name": "Sensory and Behavioural Biology",
+                                        "category": false
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R82",
+                        "name": "Entomology Food Science",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R83",
+                                "name": "Food Processing",
+                                "category": false
+                            },
+                            {
+                                "id": "R84",
+                                "name": "Food Microbiology",
+                                "category": false
+                            },
+                            {
+                                "id": "R85",
+                                "name": "Food Chemistry",
+                                "category": false
+                            },
+                            {
+                                "id": "R86",
+                                "name": "Food Biotechnology",
+                                "category": false
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R87",
+                        "name": "Forestry and Forest Sciences",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R88",
+                                "name": "Forest Biology",
+                                "category": false
+                            },
+                            {
+                                "id": "R89",
+                                "name": "Forest Management",
+                                "category": false
+                            },
+                            {
+                                "id": "R90",
+                                "name": "Wood Science and Pulp/Paper Technology",
+                                "category": false
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R91",
+                        "name": "Nutrition",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R92",
+                                "name": "Comparative Nutrition",
+                                "category": false
+                            },
+                            {
+                                "id": "R93",
+                                "name": "Human and Clinical Nutrition",
+                                "category": false
+                            },
+                            {
+                                "id": "R94",
+                                "name": "International and Community Nutrition",
+                                "category": false
+                            },
+                            {
+                                "id": "R95",
+                                "name": "Molecular, Genetic, and Biochemical Nutrition",
+                                "category": false
+                            },
+                            {
+                                "id": "R96",
+                                "name": "Nutritional Epidemiology",
+                                "category": false
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R97",
+                        "name": "Plant Sciences",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R100",
+                                "name": "Horticulture",
+                                "category": false
+                            },
+                            {
+                                "id": "R101",
+                                "name": "Plant Biology",
+                                "category": false
+                            },
+                            {
+                                "id": "R102",
+                                "name": "Plant Pathology",
+                                "category": false
+                            },
+                            {
+                                "id": "R103",
+                                "name": "Plant Breeding and Genetics",
+                                "category": false
+                            },
+                            {
+                                "id": "R136059",
+                                "name": "Evolution and Systematics of Plants and Fungi",
+                                "category": false
+                            },
+                            {
+                                "id": "R136060",
+                                "name": "Plant Physiology",
+                                "category": false
+                            },
+                            {
+                                "id": "R136061",
+                                "name": "Plant Biochemistry and Biophysics",
+                                "category": false
+                            },
+                            {
+                                "id": "R136141",
+                                "name": "Plant Cell and Developmental Biology",
+                                "category": false
+                            },
+                            {
+                                "id": "R136142",
+                                "name": "Plant Genetics",
+                                "category": false
+                            },
+                            {
+                                "id": "R136191",
+                                "name": "Ecology and Biodiversity of Plants and Ecosystems",
+                                "category": false
+                            },
+                            {
+                                "id": "R136192",
+                                "name": "Organismic Interactions, Chemical Ecology and Microbiomes of Plant Systems",
+                                "category": false
+                            },
+                            {
+                                "id": "R98",
+                                "name": "Agronomy and Crop Sciences",
+                                "category": false
+                            },
+                            {
+                                "id": "R99",
+                                "name": "Botany",
+                                "category": false
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "id": "R194",
+                "name": "Engineering",
+                "category": false,
+                "subfields": [
+                    {
+                        "id": "R137546",
+                        "name": "Plastics Engineering",
+                        "category": false
+                    },
+                    {
+                        "id": "R137550",
+                        "name": "Energy Process Engineering",
+                        "category": false
+                    },
+                    {
+                        "id": "R137556",
+                        "name": "Electrical Engineering and Information Technology",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R137557",
+                                "name": "Communications, High-Frequency and Network Technology, Theoretical Electrical Engineering",
+                                "category": false
+                            },
+                            {
+                                "id": "R137674",
+                                "name": "Electronic Semiconductors, Components, Circuits, Systems",
+                                "category": false
+                            },
+                            {
+                                "id": "R137675",
+                                "name": "Electrical Energy Generation, Distribution, Application",
+                                "category": false
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R137646",
+                        "name": "Production Technology",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R137546",
+                                "name": "Plastics Engineering",
+                                "category": false
+                            },
+                            {
+                                "id": "R137547",
+                                "name": "Primary Shaping and Reshaping Technology, Additive Manufacturing",
+                                "category": false
+                            },
+                            {
+                                "id": "R137548",
+                                "name": "Metal-Cutting and Abrasive Manufacturing Engineering",
+                                "category": false
+                            },
+                            {
+                                "id": "R137647",
+                                "name": "Joining and Separation Technology",
+                                "category": false
+                            },
+                            {
+                                "id": "R137648",
+                                "name": "Production Systems, Operations Management, Quality Management and Factory  Planning",
+                                "category": false
+                            },
+                            {
+                                "id": "R137649",
+                                "name": "Production Automation",
+                                "category": false
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R137662",
+                        "name": "Materials Engineering",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R137663",
+                                "name": "Materials in Sintering Processes and Generative Manufacturing Processes",
+                                "category": false
+                            },
+                            {
+                                "id": "R137664",
+                                "name": "Metallurgical, Thermal and Thermomechanical Treatment of Materials",
+                                "category": false
+                            },
+                            {
+                                "id": "R137665",
+                                "name": "Coating and Surface Technology",
+                                "category": false
+                            },
+                            {
+                                "id": "R137666",
+                                "name": "Mechanical Properties of Metallic Materials and their Microstructural Origins",
+                                "category": false
+                            },
+                            {
+                                "id": "R137667",
+                                "name": "Glass, Ceramics and Derived Composites",
+                                "category": false
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R195",
+                        "name": "Aerospace Engineering",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R196",
+                                "name": "Aeronautical Vehicles",
+                                "category": false
+                            },
+                            {
+                                "id": "R197",
+                                "name": "Space Vehicles",
+                                "category": false
+                            },
+                            {
+                                "id": "R198",
+                                "name": "Systems Engineering and Multidisciplinary Design Optimization",
+                                "category": false
+                            },
+                            {
+                                "id": "R199",
+                                "name": "Aerodynamics and Fluid Mechanics",
+                                "category": false
+                            },
+                            {
+                                "id": "R200",
+                                "name": "Astrodynamics",
+                                "category": false
+                            },
+                            {
+                                "id": "R201",
+                                "name": "Structures and Materials",
+                                "category": false
+                            },
+                            {
+                                "id": "R202",
+                                "name": "Propulsion and Power",
+                                "category": false
+                            },
+                            {
+                                "id": "R203",
+                                "name": "Navigation, Guidance, Control and Dynamics",
+                                "category": false
+                            },
+                            {
+                                "id": "R204",
+                                "name": "Multi-Vehicle Systems and Air Traffic Control",
+                                "category": false
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R205",
+                        "name": "Biomedical Engineering and Bioengineering",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R206",
+                                "name": "Biological Engineering",
+                                "category": false
+                            },
+                            {
+                                "id": "R207",
+                                "name": "Bioelectrical and neuroengineering",
+                                "category": false
+                            },
+                            {
+                                "id": "R208",
+                                "name": "Bioimaging and biomedical optics",
+                                "category": false
+                            },
+                            {
+                                "id": "R209",
+                                "name": "Biomaterials",
+                                "category": false
+                            },
+                            {
+                                "id": "R210",
+                                "name": "Biomechanics and biotransport",
+                                "category": false
+                            },
+                            {
+                                "id": "R211",
+                                "name": "Biomedical devices and instrumentation",
+                                "category": false
+                            },
+                            {
+                                "id": "R212",
+                                "name": "Molecular, cellular, and tissue engineering",
+                                "category": false,
+                                "subfields": [
+                                    {
+                                        "id": "R114148",
+                                        "name": "Subcellular Processes",
+                                        "category": false
+                                    },
+                                    {
+                                        "id": "R114149",
+                                        "name": "Tissues and Organs",
+                                        "category": false
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "R213",
+                                "name": "Systems and integrative engineering",
+                                "category": false
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R214",
+                        "name": "Chemical Engineering",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R215",
+                                "name": "Biochemical and Biomolecular Engineering",
+                                "category": false
+                            },
+                            {
+                                "id": "R216",
+                                "name": "Catalysis and Reaction Engineering",
+                                "category": false
+                            },
+                            {
+                                "id": "R217",
+                                "name": "Complex Fluids",
+                                "category": false
+                            },
+                            {
+                                "id": "R218",
+                                "name": "Membrane Science",
+                                "category": false
+                            },
+                            {
+                                "id": "R219",
+                                "name": "Petroleum Engineering",
+                                "category": false
+                            },
+                            {
+                                "id": "R220",
+                                "name": "Polymer Science",
+                                "category": false
+                            },
+                            {
+                                "id": "R221",
+                                "name": "Process Control and Systems",
+                                "category": false
+                            },
+                            {
+                                "id": "R222",
+                                "name": "Thermodynamics",
+                                "category": false,
+                                "subfields": [
+                                    {
+                                        "id": "R137549",
+                                        "name": "Fluid Mechanics, Technical Thermodynamics and Thermal Energy Engineering",
+                                        "category": false,
+                                        "subfields": [
+                                            {
+                                                "id": "R137550",
+                                                "name": "Energy Process Engineering",
+                                                "category": false
+                                            },
+                                            {
+                                                "id": "R137659",
+                                                "name": "Technical Thermodynamics",
+                                                "category": false
+                                            },
+                                            {
+                                                "id": "R137660",
+                                                "name": "Fluid Mechanics",
+                                                "category": false
+                                            },
+                                            {
+                                                "id": "R137661",
+                                                "name": "Hydraulic and Turbo Engines and Piston Engines",
+                                                "category": false
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "R223",
+                                "name": "Transport Phenomena",
+                                "category": false
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R224",
+                        "name": "Civil and Environmental Engineering",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R137684",
+                                "name": "Architecture, Building and Construction History, Construction Research, Sustainable Building Technology",
+                                "category": false
+                            },
+                            {
+                                "id": "R137685",
+                                "name": "Urbanism, Spatial Planning, Transportation and Infrastructure Planning, Landscape Planning",
+                                "category": false
+                            },
+                            {
+                                "id": "R137686",
+                                "name": "Construction Material Sciences, Chemistry, Building Physics",
+                                "category": false
+                            },
+                            {
+                                "id": "R137687",
+                                "name": "Structural Engineering, Building Informatics and Construction Operation",
+                                "category": false
+                            },
+                            {
+                                "id": "R137688",
+                                "name": "Applied Mechanics, Statics and Dynamics",
+                                "category": false
+                            },
+                            {
+                                "id": "R137689",
+                                "name": "Geotechnics, Hydraulic Engineering",
+                                "category": false
+                            },
+                            {
+                                "id": "R225",
+                                "name": "Civil Engineering",
+                                "category": false
+                            },
+                            {
+                                "id": "R226",
+                                "name": "Construction Engineering/management",
+                                "category": false
+                            },
+                            {
+                                "id": "R227",
+                                "name": "Environmental Engineering",
+                                "category": false
+                            },
+                            {
+                                "id": "R228",
+                                "name": "Geotechnical Engineering",
+                                "category": false
+                            },
+                            {
+                                "id": "R229",
+                                "name": "Structural Engineering",
+                                "category": false
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R230",
+                        "name": "Computer Engineering",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R231",
+                                "name": "Computer and Systems Architecture",
+                                "category": false
+                            },
+                            {
+                                "id": "R232",
+                                "name": "Digital Circuits",
+                                "category": false
+                            },
+                            {
+                                "id": "R233",
+                                "name": "Data Storage Systems",
+                                "category": false
+                            },
+                            {
+                                "id": "R234",
+                                "name": "Digital Communications and Networking",
+                                "category": false
+                            },
+                            {
+                                "id": "R235",
+                                "name": "Hardware Systems",
+                                "category": false
+                            },
+                            {
+                                "id": "R236",
+                                "name": "Robotics",
+                                "category": false
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R237",
+                        "name": "Electrical and Computer Engineering",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R238",
+                                "name": "Biomedical",
+                                "category": false
+                            },
+                            {
+                                "id": "R239",
+                                "name": "Computer Engineering",
+                                "category": false
+                            },
+                            {
+                                "id": "R240",
+                                "name": "Controls and Control Theory",
+                                "category": false
+                            },
+                            {
+                                "id": "R241",
+                                "name": "Electrical and Electronics",
+                                "category": false
+                            },
+                            {
+                                "id": "R242",
+                                "name": "Electromagnetics and photonics",
+                                "category": false
+                            },
+                            {
+                                "id": "R243",
+                                "name": "Electronic Devices and Semiconductor Manufacturing",
+                                "category": false
+                            },
+                            {
+                                "id": "R244",
+                                "name": "Nanotechnology fabrication",
+                                "category": false
+                            },
+                            {
+                                "id": "R245",
+                                "name": "Power and Energy",
+                                "category": false
+                            },
+                            {
+                                "id": "R246",
+                                "name": "Signal Processing",
+                                "category": false
+                            },
+                            {
+                                "id": "R247",
+                                "name": "Systems and Communications",
+                                "category": false
+                            },
+                            {
+                                "id": "R248",
+                                "name": "VLSI and circuits: Embedded/Hardware Systems",
+                                "category": false
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R249",
+                        "name": "Engineering Science and Materials (not elsewhere classified)",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R250",
+                                "name": "Engineering Mechanics",
+                                "category": false
+                            },
+                            {
+                                "id": "R252",
+                                "name": "Non-linear Dynamics",
+                                "category": false
+                            },
+                            {
+                                "id": "R253",
+                                "name": "Mechanics of Materials",
+                                "category": false
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R254",
+                        "name": "Materials Science and Engineering",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R137553",
+                                "name": "Thermodynamics and Kinetics as well as Properties of Phases and Microstructure of Materials",
+                                "category": false
+                            },
+                            {
+                                "id": "R137668",
+                                "name": "Synthesis and Properties of Functional Materials",
+                                "category": false
+                            },
+                            {
+                                "id": "R137669",
+                                "name": "Computer-Aided Design of Materials and Simulation of Materials Behaviour from  Atomic to Microscopic Scale",
+                                "category": false
+                            },
+                            {
+                                "id": "R209",
+                                "name": "Biomaterials",
+                                "category": false
+                            },
+                            {
+                                "id": "R255",
+                                "name": "Biology and Biomimetic Materials",
+                                "category": false
+                            },
+                            {
+                                "id": "R256",
+                                "name": "Ceramic Materials",
+                                "category": false
+                            },
+                            {
+                                "id": "R257",
+                                "name": "Metallurgy",
+                                "category": false
+                            },
+                            {
+                                "id": "R258",
+                                "name": "Polymer and Organic Materials",
+                                "category": false
+                            },
+                            {
+                                "id": "R259",
+                                "name": "Semiconductor and Optical Materials",
+                                "category": false
+                            },
+                            {
+                                "id": "R260",
+                                "name": "Structural Materials",
+                                "category": false
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R261",
+                        "name": "Mechanical Engineering",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R137650",
+                                "name": "Lightweight Construction, Textile Technology",
+                                "category": false
+                            },
+                            {
+                                "id": "R137656",
+                                "name": "Mechanics and Constructive Mechanical Engineering",
+                                "category": false
+                            },
+                            {
+                                "id": "R137657",
+                                "name": "Engineering Design, Machine Elements, Product Development",
+                                "category": false
+                            },
+                            {
+                                "id": "R137658",
+                                "name": "Mechanics",
+                                "category": false
+                            },
+                            {
+                                "id": "R262",
+                                "name": "Acoustics, Dynamics, and Controls",
+                                "category": false
+                            },
+                            {
+                                "id": "R263",
+                                "name": "Applied Mechanics",
+                                "category": false
+                            },
+                            {
+                                "id": "R264",
+                                "name": "Biomechanical Engineering",
+                                "category": false
+                            },
+                            {
+                                "id": "R265",
+                                "name": "Computer-Aided Engineering and Design",
+                                "category": false
+                            },
+                            {
+                                "id": "R266",
+                                "name": "Electro-Mechanical Systems",
+                                "category": false
+                            },
+                            {
+                                "id": "R267",
+                                "name": "Energy Systems",
+                                "category": false
+                            },
+                            {
+                                "id": "R268",
+                                "name": "Heat Transfer, Combustion",
+                                "category": false
+                            },
+                            {
+                                "id": "R269",
+                                "name": "Manufacturing",
+                                "category": false
+                            },
+                            {
+                                "id": "R270",
+                                "name": "Ocean Engineering",
+                                "category": false
+                            },
+                            {
+                                "id": "R271",
+                                "name": "Tribology",
+                                "category": false
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R272",
+                        "name": "Operations Research, Systems Engineering and Industrial Engineering",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R273",
+                                "name": "Ergonomics",
+                                "category": false
+                            },
+                            {
+                                "id": "R274",
+                                "name": "Industrial Engineering",
+                                "category": false
+                            },
+                            {
+                                "id": "R275",
+                                "name": "Operational Research",
+                                "category": false
+                            },
+                            {
+                                "id": "R276",
+                                "name": "Systems Engineering",
+                                "category": false,
+                                "subfields": [
+                                    {
+                                        "id": "R137554",
+                                        "name": "Human Factors, Ergonomics, Human-Machine Systems",
+                                        "category": false
+                                    },
+                                    {
+                                        "id": "R137555",
+                                        "name": "Biomedical Systems Technology",
+                                        "category": false
+                                    },
+                                    {
+                                        "id": "R137670",
+                                        "name": "Automation, Control Systems, Robotics, Mechatronics, Cyber Physical Systems",
+                                        "category": false
+                                    },
+                                    {
+                                        "id": "R137671",
+                                        "name": "Measurement Systems",
+                                        "category": false
+                                    },
+                                    {
+                                        "id": "R137672",
+                                        "name": "Microsystems",
+                                        "category": false
+                                    },
+                                    {
+                                        "id": "R137673",
+                                        "name": "Traffic and Transport Systems, Intelligent and Automated Traffic",
+                                        "category": false
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R277",
+                        "name": "Computational Engineering",
+                        "category": false
+                    },
+                    {
+                        "id": "R278",
+                        "name": "Information Science",
+                        "category": false
+                    },
+                    {
+                        "id": "R279",
+                        "name": "Nanoscience and Nanotechnology",
+                        "category": false
+                    },
+                    {
+                        "id": "R280",
+                        "name": "Nuclear Engineering",
+                        "category": false
+                    }
+                ]
+            },
+            {
+                "id": "R281",
+                "name": "Social and Behavioral Sciences",
+                "category": false,
+                "subfields": [
+                    {
+                        "id": "R136115",
+                        "name": "Jurisprudence",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R136116",
+                                "name": "Principles of Law and Jurisprudence",
+                                "category": false
+                            },
+                            {
+                                "id": "R136117",
+                                "name": "Private Law",
+                                "category": false
+                            },
+                            {
+                                "id": "R136118",
+                                "name": "Public Law",
+                                "category": false
+                            },
+                            {
+                                "id": "R136119",
+                                "name": "Criminal Law",
+                                "category": false
+                            },
+                            {
+                                "id": "R136120",
+                                "name": "Criminology",
+                                "category": false
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R136187",
+                        "name": "Social Sciences",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R136188",
+                                "name": "Sociological Theory",
+                                "category": false
+                            },
+                            {
+                                "id": "R136189",
+                                "name": "Empirical Social Research",
+                                "category": false
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R282",
+                        "name": "Agricultural and Resource Economics",
+                        "category": false
+                    },
+                    {
+                        "id": "R283",
+                        "name": "Social and Cultural Anthropology and Ethnology",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R136090",
+                                "name": "Asian Studies",
+                                "category": false
+                            },
+                            {
+                                "id": "R136091",
+                                "name": "African Studies",
+                                "category": false
+                            },
+                            {
+                                "id": "R136092",
+                                "name": "American Studies",
+                                "category": false
+                            },
+                            {
+                                "id": "R136093",
+                                "name": "Oceania Studies",
+                                "category": false
+                            },
+                            {
+                                "id": "R136181",
+                                "name": "Islamic Studies, Arabian Studies, Semitic Studies",
+                                "category": false
+                            },
+                            {
+                                "id": "R136182",
+                                "name": "Religious Studies and Jewish Studies",
+                                "category": false
+                            },
+                            {
+                                "id": "R284",
+                                "name": "Archaeological",
+                                "category": false
+                            },
+                            {
+                                "id": "R285",
+                                "name": "Biological and Physical",
+                                "category": false
+                            },
+                            {
+                                "id": "R286",
+                                "name": "Linguistic Anthrolpology",
+                                "category": false
+                            },
+                            {
+                                "id": "R287",
+                                "name": "Social and Cultural",
+                                "category": false
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R288",
+                        "name": "Communication Sciences",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R111778",
+                                "name": "Communication Neuroscience",
+                                "category": false
+                            },
+                            {
+                                "id": "R289",
+                                "name": "Broadcast/Video Studies",
+                                "category": false
+                            },
+                            {
+                                "id": "R290",
+                                "name": "Communication Technology and New Media",
+                                "category": false
+                            },
+                            {
+                                "id": "R291",
+                                "name": "Critical and Cultural Studies",
+                                "category": false
+                            },
+                            {
+                                "id": "R292",
+                                "name": "Gender, Race, Sexuality, and Ethnicity in Communication",
+                                "category": false
+                            },
+                            {
+                                "id": "R293",
+                                "name": "Health Communication",
+                                "category": false
+                            },
+                            {
+                                "id": "R294",
+                                "name": "International and Intercultural Communication",
+                                "category": false
+                            },
+                            {
+                                "id": "R295",
+                                "name": "Interpersonal/Small Group Communication",
+                                "category": false
+                            },
+                            {
+                                "id": "R296",
+                                "name": "Journalism Studies",
+                                "category": false
+                            },
+                            {
+                                "id": "R297",
+                                "name": "Mass Communication",
+                                "category": false
+                            },
+                            {
+                                "id": "R298",
+                                "name": "Organizational Communication",
+                                "category": false
+                            },
+                            {
+                                "id": "R299",
+                                "name": "Public Relations/Advertising",
+                                "category": false
+                            },
+                            {
+                                "id": "R300",
+                                "name": "Social Influence and Political Communication",
+                                "category": false
+                            },
+                            {
+                                "id": "R301",
+                                "name": "Speech and Rhetorical Studies",
+                                "category": false
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R302",
+                        "name": "Economics",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R114150",
+                                "name": "Quantitative Finance",
+                                "category": false
+                            },
+                            {
+                                "id": "R136111",
+                                "name": "Economic Policy, Applied Economics",
+                                "category": false
+                            },
+                            {
+                                "id": "R136190",
+                                "name": "Business Administration",
+                                "category": false
+                            },
+                            {
+                                "id": "R303",
+                                "name": "Behavioral Economics",
+                                "category": false
+                            },
+                            {
+                                "id": "R304",
+                                "name": "Econometrics",
+                                "category": false
+                            },
+                            {
+                                "id": "R305",
+                                "name": "Economic History",
+                                "category": false
+                            },
+                            {
+                                "id": "R306",
+                                "name": "Economic Theory",
+                                "category": false
+                            },
+                            {
+                                "id": "R307",
+                                "name": "Growth and Development",
+                                "category": false
+                            },
+                            {
+                                "id": "R308",
+                                "name": "Industrial Organization",
+                                "category": false
+                            },
+                            {
+                                "id": "R309",
+                                "name": "International Economics",
+                                "category": false
+                            },
+                            {
+                                "id": "R310",
+                                "name": "Labor Economics",
+                                "category": false
+                            },
+                            {
+                                "id": "R311",
+                                "name": "Macroeconomics",
+                                "category": false
+                            },
+                            {
+                                "id": "R312",
+                                "name": "Public Economics",
+                                "category": false
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R313",
+                        "name": "Geography",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R314",
+                                "name": "Physical and Environmental Geography",
+                                "category": false
+                            },
+                            {
+                                "id": "R315",
+                                "name": "Human Geography",
+                                "category": false
+                            },
+                            {
+                                "id": "R316",
+                                "name": "Nature and Society Relations",
+                                "category": false
+                            },
+                            {
+                                "id": "R317",
+                                "name": "Geographic Information Sciences",
+                                "category": false
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R318",
+                        "name": "Linguistics",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R136066",
+                                "name": "Individual Linguistics",
+                                "category": false
+                            },
+                            {
+                                "id": "R319",
+                                "name": "Anthropological Linguistics/Sociolinguistics",
+                                "category": false
+                            },
+                            {
+                                "id": "R320",
+                                "name": "Applied Linguistics",
+                                "category": false
+                            },
+                            {
+                                "id": "R321",
+                                "name": "Comparative and Historical Linguistics",
+                                "category": false
+                            },
+                            {
+                                "id": "R322",
+                                "name": "Computational Linguistics",
+                                "category": false
+                            },
+                            {
+                                "id": "R323",
+                                "name": "Discourse/Text Linguistics",
+                                "category": false
+                            },
+                            {
+                                "id": "R324",
+                                "name": "First/Second Language Acquisition",
+                                "category": false
+                            },
+                            {
+                                "id": "R325",
+                                "name": "Typological Linguistics and Linguistic Diversity",
+                                "category": false
+                            },
+                            {
+                                "id": "R326",
+                                "name": "Language Description/Documentation",
+                                "category": false
+                            },
+                            {
+                                "id": "R327",
+                                "name": "Morphology",
+                                "category": false
+                            },
+                            {
+                                "id": "R328",
+                                "name": "Phonetics/Phonology",
+                                "category": false
+                            },
+                            {
+                                "id": "R329",
+                                "name": "Psycholinguistics/Neurolinguistics",
+                                "category": false
+                            },
+                            {
+                                "id": "R330",
+                                "name": "Semantics/Pragmatics",
+                                "category": false
+                            },
+                            {
+                                "id": "R331",
+                                "name": "Syntax",
+                                "category": false
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R332",
+                        "name": "Political Science",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R333",
+                                "name": "American Politics",
+                                "category": false
+                            },
+                            {
+                                "id": "R334",
+                                "name": "Comparative Politics",
+                                "category": false
+                            },
+                            {
+                                "id": "R335",
+                                "name": "International Relations",
+                                "category": false
+                            },
+                            {
+                                "id": "R336",
+                                "name": "Models and Methods",
+                                "category": false
+                            },
+                            {
+                                "id": "R337",
+                                "name": "Political Theory",
+                                "category": false
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R338",
+                        "name": "Public Affairs, Public Policy and Public Administration",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R339",
+                                "name": "Public Administration",
+                                "category": false
+                            },
+                            {
+                                "id": "R340",
+                                "name": "Public Affairs",
+                                "category": false
+                            },
+                            {
+                                "id": "R341",
+                                "name": "Public Policy",
+                                "category": false
+                            },
+                            {
+                                "id": "R342",
+                                "name": "Urban Studies",
+                                "category": false
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R343",
+                        "name": "Psychology",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R136185",
+                                "name": "General, Cognitive and Mathematical Psychology",
+                                "category": false
+                            },
+                            {
+                                "id": "R136186",
+                                "name": "Developmental and Educational Psychology",
+                                "category": false
+                            },
+                            {
+                                "id": "R344",
+                                "name": "Biological Psychology",
+                                "category": false
+                            },
+                            {
+                                "id": "R345",
+                                "name": "Differential, Clinical and Medical Psychology, Methodology",
+                                "category": false
+                            },
+                            {
+                                "id": "R346",
+                                "name": "Cognition and Perception",
+                                "category": false
+                            },
+                            {
+                                "id": "R347",
+                                "name": "Cognitive Psychology",
+                                "category": false
+                            },
+                            {
+                                "id": "R348",
+                                "name": "Community Psychology",
+                                "category": false
+                            },
+                            {
+                                "id": "R349",
+                                "name": "Developmental Psychology",
+                                "category": false
+                            },
+                            {
+                                "id": "R350",
+                                "name": "Health Psychology",
+                                "category": false
+                            },
+                            {
+                                "id": "R351",
+                                "name": "Industrial and Organizational Psychology",
+                                "category": false
+                            },
+                            {
+                                "id": "R352",
+                                "name": "Personality and Social Contexts",
+                                "category": false
+                            },
+                            {
+                                "id": "R353",
+                                "name": "Social Psychology",
+                                "category": false
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R354",
+                        "name": "Sociology",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R114140",
+                                "name": "Physics and Society",
+                                "category": false
+                            },
+                            {
+                                "id": "R355",
+                                "name": "Demography, Population, and Ecology",
+                                "category": false
+                            },
+                            {
+                                "id": "R356",
+                                "name": "Family, Life Course, and Society",
+                                "category": false
+                            },
+                            {
+                                "id": "R357",
+                                "name": "Gender and Sexuality",
+                                "category": false
+                            },
+                            {
+                                "id": "R358",
+                                "name": "Inequality and Stratification",
+                                "category": false
+                            },
+                            {
+                                "id": "R359",
+                                "name": "Medicine and Health",
+                                "category": false
+                            },
+                            {
+                                "id": "R360",
+                                "name": "Methodologies : Quantitative, Qualitative, Comparative, and Historical",
+                                "category": false
+                            },
+                            {
+                                "id": "R361",
+                                "name": "Place and Environment",
+                                "category": false
+                            },
+                            {
+                                "id": "R362",
+                                "name": "Politics and Social Change",
+                                "category": false
+                            },
+                            {
+                                "id": "R363",
+                                "name": "Race and Ethnicity",
+                                "category": false
+                            },
+                            {
+                                "id": "R364",
+                                "name": "Regional Sociology",
+                                "category": false
+                            },
+                            {
+                                "id": "R365",
+                                "name": "Rural sociology",
+                                "category": false
+                            },
+                            {
+                                "id": "R366",
+                                "name": "Social Control, Law, Crime, and Deviance",
+                                "category": false
+                            },
+                            {
+                                "id": "R367",
+                                "name": "Social Psychology and Interaction",
+                                "category": false
+                            },
+                            {
+                                "id": "R368",
+                                "name": "Sociology of Culture",
+                                "category": false
+                            },
+                            {
+                                "id": "R369",
+                                "name": "Theory, Knowledge and Science",
+                                "category": false
+                            },
+                            {
+                                "id": "R370",
+                                "name": "Work, Economy and Organizations",
+                                "category": false
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R373",
+                        "name": "Science and Technology Studies",
+                        "category": false
+                    },
+                    {
+                        "id": "R374",
+                        "name": "Urban Studies and Planning",
+                        "category": false
+                    }
+                ]
+            },
+            {
+                "id": "R375",
+                "name": "Arts and Humanities",
+                "category": false,
+                "subfields": [
+                    {
+                        "id": "R136096",
+                        "name": "Educational Research",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R136097",
+                                "name": "General Education and History of Education",
+                                "category": false
+                            },
+                            {
+                                "id": "R136112",
+                                "name": "General and Domain-Specific Teaching and Learning",
+                                "category": false
+                            },
+                            {
+                                "id": "R136113",
+                                "name": "Education Systems and Educational Institutions",
+                                "category": false
+                            },
+                            {
+                                "id": "R136114",
+                                "name": "Educational Research on Socialization, Welfare and Professionalism Research",
+                                "category": false
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R136180",
+                        "name": "Literary Studies",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R136088",
+                                "name": "European Literature",
+                                "category": false
+                            },
+                            {
+                                "id": "R136089",
+                                "name": "American Literature",
+                                "category": false
+                            },
+                            {
+                                "id": "R396",
+                                "name": "French and Francophone Language and Literature",
+                                "category": false,
+                                "subfields": [
+                                    {
+                                        "id": "R397",
+                                        "name": "French Linguistics",
+                                        "category": false
+                                    },
+                                    {
+                                        "id": "R398",
+                                        "name": "French and Francophone Literature",
+                                        "category": false
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "R399",
+                                "name": "German Language and Literature",
+                                "category": false,
+                                "subfields": [
+                                    {
+                                        "id": "R400",
+                                        "name": "German Linguistics",
+                                        "category": false
+                                    },
+                                    {
+                                        "id": "R401",
+                                        "name": "German Literature",
+                                        "category": false,
+                                        "subfields": [
+                                            {
+                                                "id": "R136080",
+                                                "name": "Medieval German Literature",
+                                                "category": false
+                                            },
+                                            {
+                                                "id": "R136081",
+                                                "name": "Modern German Literature",
+                                                "category": false
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "R460",
+                                "name": "Spanish and Portuguese Language and Literature",
+                                "category": false,
+                                "subfields": [
+                                    {
+                                        "id": "R461",
+                                        "name": "Latin American Literature",
+                                        "category": false
+                                    },
+                                    {
+                                        "id": "R462",
+                                        "name": "Portuguese Literature",
+                                        "category": false
+                                    },
+                                    {
+                                        "id": "R463",
+                                        "name": "Spanish Linguistics",
+                                        "category": false
+                                    },
+                                    {
+                                        "id": "R464",
+                                        "name": "Spanish Literature",
+                                        "category": false
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R376",
+                        "name": "American Studies",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R377",
+                                "name": "American Film Studies",
+                                "category": false
+                            },
+                            {
+                                "id": "R378",
+                                "name": "American Material Culture",
+                                "category": false
+                            },
+                            {
+                                "id": "R379",
+                                "name": "American Popular Culture",
+                                "category": false
+                            },
+                            {
+                                "id": "R380",
+                                "name": "Ethnic Studies",
+                                "category": false
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R381",
+                        "name": "Classics",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R382",
+                                "name": "Ancient History (Greek and Roman through Late Antiquity)",
+                                "category": false
+                            },
+                            {
+                                "id": "R383",
+                                "name": "Ancient Philosophy",
+                                "category": false
+                            },
+                            {
+                                "id": "R384",
+                                "name": "Byzantine and Modern Greek",
+                                "category": false
+                            },
+                            {
+                                "id": "R385",
+                                "name": "Classical Archaeology and Art History",
+                                "category": false
+                            },
+                            {
+                                "id": "R386",
+                                "name": "Classical Literature and Philology",
+                                "category": false
+                            },
+                            {
+                                "id": "R387",
+                                "name": "Indo-European Linguistics and Philology",
+                                "category": false
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R388",
+                        "name": "Comparative Literature",
+                        "category": false
+                    },
+                    {
+                        "id": "R389",
+                        "name": "English Language and Literature",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R390",
+                                "name": "Literature in English, British Isles",
+                                "category": false
+                            },
+                            {
+                                "id": "R391",
+                                "name": "Literature in English, Anglophone (other than British Isles and North America)",
+                                "category": false
+                            },
+                            {
+                                "id": "R392",
+                                "name": "Literature in English, North America (other than ethnic and minority)",
+                                "category": false
+                            },
+                            {
+                                "id": "R393",
+                                "name": "Literature in English, North America, ethnic and minority",
+                                "category": false
+                            },
+                            {
+                                "id": "R394",
+                                "name": "Feminist, Gender and Sexuality Studies",
+                                "category": false
+                            },
+                            {
+                                "id": "R395",
+                                "name": "Rhetoric and Composition",
+                                "category": false
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R402",
+                        "name": "Language, Societies, and Cultures",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R136179",
+                                "name": "Egyptology and Ancient Near Eastern Studies",
+                                "category": false
+                            },
+                            {
+                                "id": "R403",
+                                "name": "African Languages and Societies",
+                                "category": false
+                            },
+                            {
+                                "id": "R404",
+                                "name": "East Asian Languages and Societies",
+                                "category": false
+                            },
+                            {
+                                "id": "R405",
+                                "name": "European Languages and Societies (not elsewhere classified)",
+                                "category": false
+                            },
+                            {
+                                "id": "R406",
+                                "name": "Latin American Languages and Societies (not elsewhere classified",
+                                "category": false
+                            },
+                            {
+                                "id": "R407",
+                                "name": "Near Eastern Languages and Societies",
+                                "category": false
+                            },
+                            {
+                                "id": "R408",
+                                "name": "Slavic Languages and Societies",
+                                "category": false
+                            },
+                            {
+                                "id": "R409",
+                                "name": "South and Southeast Asian Languages and Societies",
+                                "category": false
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R410",
+                        "name": "History",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R136064",
+                                "name": "Early Modern History",
+                                "category": false
+                            },
+                            {
+                                "id": "R136065",
+                                "name": "Modern and Current History",
+                                "category": false
+                            },
+                            {
+                                "id": "R411",
+                                "name": "African",
+                                "category": false
+                            },
+                            {
+                                "id": "R412",
+                                "name": "Asian",
+                                "category": false
+                            },
+                            {
+                                "id": "R413",
+                                "name": "European",
+                                "category": false
+                            },
+                            {
+                                "id": "R414",
+                                "name": "Islamic World/Near East",
+                                "category": false
+                            },
+                            {
+                                "id": "R415",
+                                "name": "Latin American",
+                                "category": false
+                            },
+                            {
+                                "id": "R416",
+                                "name": "United States",
+                                "category": false
+                            },
+                            {
+                                "id": "R417",
+                                "name": "Cultural History",
+                                "category": false
+                            },
+                            {
+                                "id": "R418",
+                                "name": "Diplomatic History",
+                                "category": false
+                            },
+                            {
+                                "id": "R419",
+                                "name": "Gender",
+                                "category": false
+                            },
+                            {
+                                "id": "R420",
+                                "name": "History of Religion",
+                                "category": false
+                            },
+                            {
+                                "id": "R421",
+                                "name": "History of Science, Technology, and Medicine",
+                                "category": false
+                            },
+                            {
+                                "id": "R422",
+                                "name": "Intellectual History",
+                                "category": false
+                            },
+                            {
+                                "id": "R423",
+                                "name": "Legal",
+                                "category": false
+                            },
+                            {
+                                "id": "R424",
+                                "name": "Medieval History",
+                                "category": false
+                            },
+                            {
+                                "id": "R425",
+                                "name": "Military History",
+                                "category": false
+                            },
+                            {
+                                "id": "R426",
+                                "name": "Political History",
+                                "category": false
+                            },
+                            {
+                                "id": "R427",
+                                "name": "Social History",
+                                "category": false
+                            },
+                            {
+                                "id": "R428",
+                                "name": "Women’s History",
+                                "category": false
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R429",
+                        "name": "History of Art, Architecture and Archaeology",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R430",
+                                "name": "American Art and Architecture",
+                                "category": false
+                            },
+                            {
+                                "id": "R431",
+                                "name": "Ancient, Medieval, Renaissance and Baroque Art and Architecture",
+                                "category": false
+                            },
+                            {
+                                "id": "R432",
+                                "name": "Asian Art and Architecture",
+                                "category": false
+                            },
+                            {
+                                "id": "R433",
+                                "name": "Contemporary Art",
+                                "category": false
+                            },
+                            {
+                                "id": "R434",
+                                "name": "Modern Art and Architecture",
+                                "category": false
+                            },
+                            {
+                                "id": "R435",
+                                "name": "Theory and Criticism",
+                                "category": false
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R436",
+                        "name": "Musicology",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R136062",
+                                "name": "Theatre and Media Studies",
+                                "category": false
+                            },
+                            {
+                                "id": "R136063",
+                                "name": "Art History",
+                                "category": false
+                            },
+                            {
+                                "id": "R437",
+                                "name": "Composition",
+                                "category": false
+                            },
+                            {
+                                "id": "R438",
+                                "name": "Ethnomusicology",
+                                "category": false
+                            },
+                            {
+                                "id": "R439",
+                                "name": "Musicology",
+                                "category": false
+                            },
+                            {
+                                "id": "R440",
+                                "name": "Music Theory",
+                                "category": false
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R441",
+                        "name": "Philosophy",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R136094",
+                                "name": "Theoretical Philosophy",
+                                "category": false
+                            },
+                            {
+                                "id": "R136095",
+                                "name": "Practical Philosophy",
+                                "category": false
+                            },
+                            {
+                                "id": "R442",
+                                "name": "Continental Philosophy",
+                                "category": false
+                            },
+                            {
+                                "id": "R443",
+                                "name": "Epistemology",
+                                "category": false
+                            },
+                            {
+                                "id": "R444",
+                                "name": "Esthetics",
+                                "category": false
+                            },
+                            {
+                                "id": "R445",
+                                "name": "Ethics and Political Philosophy",
+                                "category": false
+                            },
+                            {
+                                "id": "R446",
+                                "name": "Feminist Philosophy",
+                                "category": false
+                            },
+                            {
+                                "id": "R447",
+                                "name": "History of Philosophy",
+                                "category": false
+                            },
+                            {
+                                "id": "R448",
+                                "name": "Logic and foundations of mathematics",
+                                "category": false
+                            },
+                            {
+                                "id": "R449",
+                                "name": "Metaphysics",
+                                "category": false
+                            },
+                            {
+                                "id": "R450",
+                                "name": "Philosophy of Language",
+                                "category": false
+                            },
+                            {
+                                "id": "R451",
+                                "name": "Philosophy of Mind",
+                                "category": false
+                            },
+                            {
+                                "id": "R452",
+                                "name": "Philosophy of Science",
+                                "category": false
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R453",
+                        "name": "Religion",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R454",
+                                "name": "Biblical Studies",
+                                "category": false
+                            },
+                            {
+                                "id": "R455",
+                                "name": "Comparative Methodologies and Theories",
+                                "category": false
+                            },
+                            {
+                                "id": "R456",
+                                "name": "Ethics",
+                                "category": false
+                            },
+                            {
+                                "id": "R457",
+                                "name": "History of Religions of Western Origin",
+                                "category": false
+                            },
+                            {
+                                "id": "R458",
+                                "name": "History of Religions of Eastern Origins",
+                                "category": false
+                            },
+                            {
+                                "id": "R459",
+                                "name": "Religious Thought/Theology/Philosophy of Religion",
+                                "category": false,
+                                "subfields": [
+                                    {
+                                        "id": "R136183",
+                                        "name": "Protestant Theology",
+                                        "category": false
+                                    },
+                                    {
+                                        "id": "R136184",
+                                        "name": "Roman Catholic Theology",
+                                        "category": false
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R465",
+                        "name": "Theatre and Performance Studies",
+                        "category": false,
+                        "subfields": [
+                            {
+                                "id": "R466",
+                                "name": "Theatre History",
+                                "category": false
+                            },
+                            {
+                                "id": "R467",
+                                "name": "Dramatic Literature, Criticism and Theory",
+                                "category": false
+                            },
+                            {
+                                "id": "R468",
+                                "name": "Performance Studies",
+                                "category": false
+                            },
+                            {
+                                "id": "R469",
+                                "name": "Playwriting",
+                                "category": false
+                            }
+                        ]
+                    },
+                    {
+                        "id": "R470",
+                        "name": "Feminist, Gender, and Sexuality Studies",
+                        "category": false
+                    },
+                    {
+                        "id": "R471",
+                        "name": "Film Studies",
+                        "category": false
+                    },
+                    {
+                        "id": "R472",
+                        "name": "Race, Ethnicity and post-Colonial Studies",
+                        "category": false
+                    },
+                    {
+                        "id": "R473",
+                        "name": "Rhetoric and Composition",
+                        "category": false
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": "R161726",
+        "name": "Digital Humanities",
+        "category": true
+    },
+    {
+        "id": "R576366",
+        "name": "Computer vision",
+        "category": true
+    },
+    {
+        "id": "R576404",
+        "name": "Recommendation system",
+        "category": true
+    },
+    {
+        "id": "R588353",
+        "name": "Gaming research",
+        "category": true
+    },
+    {
+        "id": "R595667",
+        "name": "Urban ecology",
+        "category": true
+    },
+    {
+        "id": "R600301",
+        "name": "Phenological trends",
+        "category": true
+    },
+    {
+        "id": "R644168",
+        "name": "Food Information Engineering",
+        "category": true
+    },
+    {
+        "id": "R644169",
+        "name": "Food Computing",
+        "category": true
+    },
+    {
+        "id": "R645183",
+        "name": "Food Science and nutrition",
+        "category": true
+    },
+    {
+        "id": "R645795",
+        "name": "Object recognition",
+        "category": true
+    },
+    {
+        "id": "R651623",
+        "name": "Community ecology",
+        "category": true
+    },
+    {
+        "id": "R651981",
+        "name": "biotic resistance",
+        "category": true
+    },
+    {
+        "id": "R652170",
+        "name": "propagule pressure ",
+        "category": true
+    },
+    {
+        "id": "R652183",
+        "name": "Ecology",
+        "category": true
+    },
+    {
+        "id": "R652197",
+        "name": "Co-existence",
+        "category": true
+    },
+    {
+        "id": "R653592",
+        "name": "wetland ecology",
+        "category": true
+    },
+    {
+        "id": "R653932",
+        "name": "marine ecology",
+        "category": true
+    },
+    {
+        "id": "R654313",
+        "name": "Population Ecology",
+        "category": true
+    },
+    {
+        "id": "R654501",
+        "name": "invasion biology",
+        "category": true
+    },
+    {
+        "id": "R654746",
+        "name": "invasion biology",
+        "category": true
+    },
+    {
+        "id": "R664506",
+        "name": "Restoration ecology",
+        "category": true
+    },
+    {
+        "id": "R677193",
+        "name": "new resource",
+        "category": true
+    },
+    {
+        "id": "R75674",
+        "name": "Seafood science and technology",
+        "category": true
+    }
+]

@@ -1,0 +1,432 @@
+orkg:
+  user: # ORKG username
+  password: # ORKG password
+  server_url: https://incubating.orkg.org/
+  nlp_api_endpoint: 'nlp/api/annotation/rfclf'
+  attributes:
+    research_field: RR132
+    has_triples: P130001
+  similarity:
+    general_threshold: 0.5  # General purpose similarity threshold for ORKG operations
+  auth:
+    client_id: 'orkg-client'
+    client_secret: 'secret'
+    auth_url: 'api/oauth/token'
+    api:
+      literals_endpoint: '/api/literals/'
+      statements_endpoint: '/api/statements'
+
+debug: true  # Or set it to false if you don't want debug logging
+
+optimization:
+  cache:
+    ttl: 3600
+    max_size: 1000
+  rate_limiting:
+    max_calls: 10
+    time_window: 60
+
+huggingface:
+  api_key: ""
+
+ollama:
+  base_url: "http://localhost:11434"
+  model: "mistral:latest"
+  timeout: 360
+  max_retries: 3
+  retry_delay: 2
+
+crossref:
+  crossref_api_url: "https://api.crossref.org/works/"
+
+sparql:
+  endpoint: https://query.orkg.org/sparql
+
+github:
+  access_token: your_github_access_token
+
+local:
+  image_dir: images
+  table_dir: tables
+
+server:
+  host: "0.0.0.0"
+  port: 8000
+
+statement_processor:
+  cache:
+    statement_ttl: 3600    # Time-to-live for statement cache (1 hour)
+    url_ttl: 86400        # Time-to-live for URL cache (24 hours)
+    score_ttl: 43200      # Time-to-live for score cache (12 hours)
+    max_size: 1000        # Maximum number of items in cache
+
+  processing:
+    initial_chunk_size: 10      # Initial sample size
+    meaning_threshold: 0.85     # When to consider meanings "same"
+    max_meaning_samples: 20     # Max samples to check before concluding
+    recursive_split_depth: 3    # How many times to split chunks for sampling
+
+  scoring:
+    semantic_threshold: 0.7     # For general statement semantic analysis
+    min_authority_score: 0.3    # Minimum authority score
+    trusted_domains:            # Domain trust scores
+      schema.org: 1.0
+      w3.org: 1.0
+      wikipedia.org: 0.8
+      dbpedia.org: 0.8
+      wikidata.org: 0.8
+
+  similarity:
+    statement_comparison: 0.85   # For comparing statement meanings
+    cross_section: 0.75         # For comparing statements across sections
+    property_match: 0.7         # For matching property values
+    weights: # Weights for final confidence score
+      semantic_coherence: 0.4
+      section_presence: 0.3
+      llm_confidence: 0.3
+
+  property_processing:
+    chunk_size: 1000
+    max_workers: 4
+    cache_ttl: 3600
+    backpressure_limit: 10
+    retry:
+      max_attempts: 3
+      backoff_factor: 2
+      max_backoff: 30
+    validation:
+      min_confidence: 0.7
+      require_rag_validation: true
+    update:
+      batch_size: 50
+      concurrent_updates: 5
+
+benchmarking:
+  paper_collection:
+    base_url: "https://sandbox.orkg.org/api"
+    papers_per_domain: 20
+    min_papers_total: 100
+    research_fields:
+      - id: "R112118"
+        name: "Computer Vision and Pattern Recognition"
+        description: "Computer Vision and Pattern Recognition research papers"
+      - id: "R112123"
+        name: "Human Computer Interfaces"
+        description: "Human Computer Interfaces research papers"
+      - id: "R112125"
+        name: "Machine Learning"
+        description: "Machine Learning research papers"
+      - id: "R145261"
+        name: "Natural Language Processing"
+        description: "Natural Language Processing research papers"
+      - id: "R135"
+        name: "Databases/Information Systems"
+        description: "Databases/Information Systems research papers"
+      - id: "R137681"
+        name: "Information Systems, Process and Knowledge Management"
+        description: "Information Systems, Process and Knowledge Management research papers"
+      - id: "R122"
+        name: "Chemistry"
+        description: "Chemistry research papers"
+      - id: "R108"
+        name: "Applied Mathematics"
+        description: "Applied Mathematics papers"
+      - id: "R142"
+        name: "Earth Sciences"
+        description: "Earth Sciences research papers"
+      - id: "R156"
+        name: "Mathematics"
+        description: "Mathematics research papers"
+      - id: "R173"
+        name: "Physics"
+        description: "Physics research papers"
+      - id: "R104"
+        name: "Bioinformatics"
+        description: "Bioinformatics research papers"
+      - id: "R136173"
+        name: "Ecology of Land Use"
+        description: "Ecology of Land Use research papers"
+      - id: "R136175"
+        name: "Animal Breeding, Animal Nutrition, Animal Husbandry"
+        description: "Animal Breeding, Animal Nutrition, Animal Husbandry research papers"
+      - id: "R136177"
+        name: "Plant Cultivation, Plant Nutrition, Agricultural Technology"
+        description: "Plant Cultivation, Plant Nutrition, Agricultural Technology"
+      - id: "R136178"
+        name: "Agricultural Economics, Agricultural Policy, Agricultural Sociology"
+        description: "Agricultural Economics, Agricultural Policy, Agricultural Sociology research papers"
+      - id: "R19"
+        name: "Cell and Developmental Biology"
+        description: "Cell and Developmental Biology research papers"
+      - id: "R35"
+        name: "Genetics and Genomics"
+        description: "Genetics and Genomics research papers"
+      - id: "R31"
+        name: "Public Health"
+        description: "Public Health research papers"
+      - id: "R57"
+        name: "Virology"
+        description: "Virology research papers"
+      - id: "R55"
+        name: "Microbial Physiology"
+        description: "Microbial Physiology research papers"
+      - id: "R53"
+        name: "Bacteriology"
+        description: "Bacteriology research papers"
+      - id: "R77"
+        name: "Animal Sciences"
+        description: "Animal Sciences research papers"
+      - id: "R136125"
+        name: "Evolution, Anthropology"
+        description: "Evolution, Anthropology research papers"
+      - id: "R88"
+        name: "Forest Biology"
+        description: "Forest Biology research papers"
+      - id: "R89"
+        name: "Forest Management"
+        description: "Forest Management research papers"
+      - id: "R93"
+        name: "Human and Clinical Nutrition"
+        description: "Human and Clinical Nutrition research papers"
+      - id: "R96"
+        name: "Nutritional Epidemiology"
+        description: "Nutritional Epidemiology research papers"
+      - id: "R61"
+        name: "Computational Neuroscience"
+        description: "Computational Neuroscience research papers"
+      - id: "R60"
+        name: "Cognitive Neuroscience"
+        description: "Cognitive Neuroscience research papers"
+      - id: "R62"
+        name: "Developmental Neuroscience"
+        description: "Developmental Neuroscience research papers"
+      - id: "R63"
+        name: "Molecular and Cellular Neuroscience"
+        description: "Molecular and Cellular Neuroscience research papers"
+      - id: "R64"
+        name: "Systems Neuroscience"
+        description: "Systems Neuroscience research papers"
+      - id: "R137550"
+        name: "Energy Process Engineering"
+        description: "Energy Process Engineering research papers"
+      - id: "R137556"
+        name: "Electrical Engineering and Information Technology"
+        description: "Electrical Engineering and Information Technology research papers"
+      - id: "R137665"
+        name: "Coating and Surface Technology"
+        description: "Coating and Surface Technology research papers"
+      - id: "R137666"
+        name: "Mechanical Properties of Metallic Materials and their Microstructural Origins"
+        description: "Mechanical Properties of Metallic Materials and their Microstructural Origins research papers"
+      - id: "R198"
+        name: "Systems Engineering and Multidisciplinary Design Optimization"
+        description: "Systems Engineering and Multidisciplinary Design Optimization research papers"
+      - id: "R199"
+        name: "Aerodynamics and Fluid Mechanics"
+        description: "Aerodynamics and Fluid Mechanics research papers"
+      - id: "R204"
+        name: "Multi-Vehicle Systems and Air Traffic Control"
+        description: "Multi-Vehicle Systems and Air Traffic Control research papers"
+      - id: "R207"
+        name: "Bioelectrical and neuroengineering"
+        description: "Bioelectrical and neuroengineering research papers"
+      - id: "R208"
+        name: "Bioimaging and biomedical optics"
+        description: "Bioimaging and biomedical optics research papers"
+      - id: "R209"
+        name: "Biomaterials"
+        description: "Biomaterials research papers"
+      - id: "R212"
+        name: "Molecular, cellular, and tissue engineering"
+        description: "Molecular, cellular, and tissue engineering research papers"
+      - id: "R213"
+        name: "Systems and integrative engineering"
+        description: "Systems and integrative engineering research papers"
+      - id: "R216"
+        name: "Catalysis and Reaction Engineering"
+        description: "Catalysis and Reaction Engineering research papers"
+      - id: "R219"
+        name: "Petroleum Engineering"
+        description: "Petroleum Engineering research papers"
+      - id: "R137549"
+        name: "Fluid Mechanics, Technical Thermodynamics and Thermal Energy Engineering"
+        description: "Fluid Mechanics, Technical Thermodynamics and Thermal Energy Engineering research papers"
+      - id: "R223"
+        name: "Transport Phenomena"
+        description: "Transport Phenomena research papers"
+      - id: "R137686"
+        name: "Construction Material Sciences, Chemistry, Building Physics"
+        description: "Construction Material Sciences, Chemistry, Building Physics research papers"
+      - id: "R137688"
+        name: "Applied Mechanics, Statics and Dynamics"
+        description: "Applied Mechanics, Statics and Dynamics research papers"
+      - id: "R225"
+        name: "Civil Engineering"
+        description: "Civil Engineering research papers"
+      - id: "R226"
+        name: "Construction Engineering/management"
+        description: "Construction Engineering/management research papers"
+      - id: "R227"
+        name: "Environmental Engineering"
+        description: "Environmental Engineering research papers"
+      - id: "R228"
+        name: "Geotechnical Engineering"
+        description: "Geotechnical Engineering research papers"
+      - id: "R229"
+        name: "Structural Engineering"
+        description: "Structural Engineering research papers"
+      - id: "R231"
+        name: "Computer and Systems Architecture"
+        description: "Computer and Systems Architecture research papers"
+      - id: "R233"
+        name: "Data Storage Systems"
+        description: "Data Storage Systems research papers"
+      - id: "R234"
+        name: "Digital Communications and Networking"
+        description: "Digital Communications and Networking research papers"
+      - id: "R235"
+        name: "Hardware Systems"
+        description: "Hardware Systems research papers"
+      - id: "R236"
+        name: "Robotics"
+        description: "Robotics research papers"
+      - id: "R238"
+        name: "Biomedical"
+        description: "Biomedical research papers"
+      - id: "R239"
+        name: "Computer Engineering"
+        description: "Computer Engineering research papers"
+      - id: "R241"
+        name: "Electrical and Electronics"
+        description: "Electrical and Electronics research papers"
+      - id: "R243"
+        name: "Electronic Devices and Semiconductor Manufacturing"
+        description: "Electronic Devices and Semiconductor Manufacturing research papers"
+      - id: "R245"
+        name: "Power and Energy"
+        description: "Power and Energy research papers"
+      - id: "R246"
+        name: "Signal Processing"
+        description: "Signal Processing research papers"
+      - id: "R247"
+        name: "Systems and Communications"
+        description: "Systems and Communications research papers"
+      - id: "R250"
+        name: "Engineering Mechanics"
+        description: "Engineering Mechanics research papers"
+      - id: "R258"
+        name: "Polymer and Organic Materials"
+        description: "Polymer and Organic Materials research papers"
+      - id: "R259"
+        name: "Semiconductor and Optical Materials"
+        description: "Semiconductor and Optical Materials research papers"
+      - id: "R263"
+        name: "Applied Mechanics"
+        description: "Applied Mechanics research papers"
+      - id: "R265"
+        name: "Computer-Aided Engineering and Design"
+        description: "Computer-Aided Engineering and Design research papers"
+      - id: "R266"
+        name: "Electro-Mechanical Systems"
+        description: "Electro-Mechanical Systems research papers"
+      - id: "R137658"
+        name: "Mechanics"
+        description: "Mechanics research papers"
+      - id: "R270"
+        name: "Ocean Engineering"
+        description: "Ocean Engineering research papers"
+      - id: "R274"
+        name: "Industrial Engineering"
+        description: "Industrial Engineering research papers"
+      - id: "R275"
+        name: "Operational Research"
+        description: "Operational Research research papers"
+      - id: "R137671"
+        name: "Measurement Systems"
+        description: "Measurement Systems research papers"
+      - id: "R277"
+        name: "Computational Engineering"
+        description: "Computational Engineering research papers"
+      - id: "R278"
+        name: "Information Science"
+        description: "Information Science research papers"
+      - id: "R279"
+        name: "Nanoscience and Nanotechnology"
+        description: "Nanoscience and Nanotechnology research papers"
+      - id: "R136189"
+        name: "Empirical Social Research"
+        description: "Empirical Social Research research papers"
+      - id: "R332"
+        name: "Political Science"
+        description: "Political Science research papers"
+      - id: "R282"
+        name: "Agricultural and Resource Economics"
+        description: "Agricultural and Resource Economics research papers"
+      - id: "R136115"
+        name: "Jurisprudence"
+        description: "Jurisprudence research papers"
+      - id: "R320"
+        name: "Applied Linguistics"
+        description: "Applied Linguistics research papers"
+      - id: "R322"
+        name: "Computational Linguistics"
+        description: "Computational Linguistics research papers"
+      - id: "R350"
+        name: "Health Psychology"
+        description: "Health Psychology research papers"
+      - id: "R353"
+        name: "Social Psychology"
+        description: "Social Psychology research papers"
+      - id: "R361"
+        name: "Place and Environment"
+        description: "Place and Environment research papers"
+      - id: "R362"
+        name: "Politics and Social Change"
+        description: "Politics and Social Change research papers"
+      - id: "R359"
+        name: "Medicine and Health"
+        description: "Medicine and Health research papers"
+      - id: "R293"
+        name: "Health Communication"
+        description: "Health Communication research papers"
+      - id: "R300"
+        name: "Social Influence and Political Communication"
+        description: "Social Influence and Political Communication research papers"
+      - id: "R136190"
+        name: "Business Administration"
+        description: "Business Administration research papers"
+      - id: "R303"
+        name: "Behavioral Economics"
+        description: "Behavioral Economics research papers"
+      - id: "R313"
+        name: "Geography"
+        description: "Geography research papers"
+      - id: "R374"
+        name: "Urban Studies and Planning"
+        description: "Urban Studies and Planning research papers"
+      - id: "R417"
+        name: "Cultural History"
+        description: "Cultural History research papers"
+      - id: "R136065"
+        name: "Modern and Current History"
+        description: "Modern and Current History research papers"
+      - id: "R105"
+        name: "Biotechnology"
+        description: "Biotechnology research papers"
+      - id: "R106"
+        name: "Systems Biology"
+        description: "Systems Biology research papers"
+      - id: "R32"
+        name: "Environmental Health"
+        description: "Environmental Health research papers"
+      - id: "R33"
+        name: "Epidemiology"
+        description: "Epidemiology research papers"
+      - id: "R14"
+        name: "Biochemistry"
+        description: "Biochemistry research papers"
+
+    filters:
+      min_year_offset: 10  # Papers must be newer than current_year - min_year_offset
+      require_doi: true    # Only collect papers with DOI
+      batch_size: 100      # Number of papers to fetch in each API call

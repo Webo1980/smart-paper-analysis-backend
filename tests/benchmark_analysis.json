@@ -1,0 +1,58 @@
+{
+  "field_matching": {
+    "matches": {
+      "exact": 0,
+      "top5": 1,
+      "mismatch": 0
+    },
+    "confusion_matrix": {
+      "Computer Science": {
+        "Information Science": 1,
+        "Computer Science": 1,
+        "Data Science": 1
+      }
+    },
+    "kappa": 0.0
+  },
+  "metrics_stats": {
+    "accuracy": {
+      "mean": 0.9099999999999999,
+      "std": 0.024494897427831768,
+      "ci_95": [
+        0.8759956309670871,
+        0.9440043690329127
+      ],
+      "quartiles": [
+        0.89,
+        0.91,
+        0.92
+      ]
+    },
+    "processing_time": {
+      "mean": 120.0,
+      "std": 3.40587727318528,
+      "ci_95": [
+        115.27188435798016,
+        124.72811564201984
+      ],
+      "quartiles": [
+        118.0,
+        120.0,
+        122.0
+      ]
+    },
+    "field_coverage": {
+      "mean": 0.85,
+      "std": 0.020000000000000018,
+      "ci_95": [
+        0.822235548948022,
+        0.877764451051978
+      ],
+      "quartiles": [
+        0.84,
+        0.85,
+        0.86
+      ]
+    }
+  }
+}
